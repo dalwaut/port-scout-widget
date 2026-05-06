@@ -1,0 +1,17 @@
+{
+  "id": "port-scout",
+  "name": "Port Scout",
+  "description": "Monitor active listening ports with process names and one-click kill",
+  "version": "1.0.0",
+  "author": "Boutabyte",
+  "url": "https://github.com/dalwaut/port-scout-widget",
+  "entry": "port-scout-widget.py",
+  "icon": "icon.png",
+  "category": "Developer Tools",
+  "requires": ["python3-gi", "python3-gi-cairo"],
+  "theme": {
+    "bg": "#171c25",
+    "accent": "#51b3cf",
+    "text": "#d8e0ea"
+  }
+}
