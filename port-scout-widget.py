@@ -627,6 +627,7 @@ class PortScoutWidget(Gtk.Window):
 
 if __name__ == "__main__":
     signal.signal(signal.SIGINT, signal.SIG_DFL)
+    signal.signal(signal.SIGTERM, lambda *_: Gtk.main_quit())
     w = PortScoutWidget()
     w.connect("destroy", Gtk.main_quit)
     Gtk.main()
